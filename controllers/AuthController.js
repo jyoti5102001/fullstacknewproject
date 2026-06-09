@@ -1,5 +1,5 @@
-const UserModel = require('../models/UserModel');
-const bcrypt = require('bcrypt');
+const UserModel = require('../models/user.js');
+const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
 
 const signup = async (req, res) => {
